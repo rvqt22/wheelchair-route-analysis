@@ -11,4 +11,4 @@ Start with an editable home template, or upload a DXF/DWG floor plan (up to 10 M
 
 - `wheelchair-route-analysis.zip` contains the runnable HTML, assets and third-party notices. Extract it and serve the folder with `python -m http.server 8000`, then open `http://localhost:8000`.
 - Home drawings are processed in the browser. Recent results are stored on that browser; an exported plan can contain home layout and measurements.
-- Recommendation cards use manufacturer-hosted model photos where available and fall back to a local illustration. Manufacturer photos are not included in the ZIP. The LibreDWG notices and corresponding source remain in `notices/`.
+- The recommendation panel offers an optional 11-model photo gallery. Photos load from manufacturers using alternate gallery URLs if needed. An unavailable source is marked with a retry button and the original product link. Manufacturer photos are not included in the ZIP. The LibreDWG notices and corresponding source remain in `notices/`.

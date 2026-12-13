@@ -1,2 +1,14 @@
-# wheelchair-route-analysis
-Group 6 • 3D Wheelchair Route Analysis System for Homes
+# 3D Wheelchair Route Analysis System for Homes
+## 3D 기반 주거 공간 휠체어 이동 경로 분석 시스템
+
+Group 6 · Architectural Computer Programming · SeoulTech
+
+[Open the final app](https://rvqt22.github.io/wheelchair-route-analysis/)
+
+Start with an editable home template, or upload a DXF/DWG floor plan (up to 10 MB). Confirm the wheelchair size and any missing measurements, then review a route and play the 3D simulation. A route result applies to the modeled geometry and entered values; it is not a real-world accessibility certification.
+
+편집 가능한 주거 평면도 템플릿을 선택하거나 DXF/DWG 평면도(최대 10 MB)를 올리세요. 휠체어 크기와 누락된 치수를 확인한 뒤 경로별 결과와 3D 시뮬레이션을 볼 수 있습니다. 결과는 입력값과 모델을 바탕으로 한 검토이며 실제 접근성 인증이 아닙니다.
+
+- `wheelchair-route-analysis.zip` contains the runnable HTML, assets and third-party notices. Extract it and serve the folder with `python -m http.server 8000`, then open `http://localhost:8000`.
+- Home drawings are processed in the browser. Recent results are stored on that browser; an exported plan can contain home layout and measurements.
+- Manufacturer model photos in this distribution are replaced with an illustration. The LibreDWG notices and corresponding source remain in `notices/`.
